@@ -2143,6 +2143,10 @@ textarea.f-inp{height:auto;padding:10px 12px;resize:none}
 /* thích ứng khung điện thoại của prototype (popup nằm trong màn hình điện thoại, không phủ cả trình duyệt) */
 .ov{position:absolute}
 .sheet{height:95%}
+/* form của prototype hẹp hơn bản final (ô Ghi chú ~318px thay ~375px): giữ ô đã lưu trên 1 dòng như bản final –
+   các nhãn đạt / không đạt / Sửa không xuống dòng, tên POP tự rút gọn (…) khi thiếu chỗ */
+.nt-prog,.nt-edit{white-space:nowrap;flex:none}
+.nt-ks{flex:0 1 auto;min-width:0}
 </style></template>
 <template id="gc-tile-tpl">
       <div class="note-tile empty" id="noteTile" onclick="GC.openSheet()" role="button" tabindex="0">
